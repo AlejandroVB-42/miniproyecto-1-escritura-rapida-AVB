@@ -1,0 +1,7 @@
+module:com.example.escriturarapida
+com.example.escriturarapida
+com.example.escriturarapida.controller
+com.example.escriturarapida.interfaces
+com.example.escriturarapida.model.game
+com.example.escriturarapida.model.words
+com.example.escriturarapida.view
