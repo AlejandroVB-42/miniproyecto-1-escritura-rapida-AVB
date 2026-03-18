@@ -13,6 +13,7 @@
 <?import javafx.scene.shape.Circle?>
 <?import javafx.scene.shape.Line?>
 <?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
 <!--
@@ -117,7 +118,7 @@
             <Region prefWidth="10" />
             <!-- Nivel badge -->
             <HBox alignment="CENTER" spacing="6" style="-fx-background-color: #22201A; -fx-background-radius: 20; -fx-border-color: #C9A84C; -fx-border-radius: 20; -fx-border-width: 1; -fx-padding: 6 16 6 16;">
-                <Text style="-fx-font-size: 14px;" text="🏆" />
+                <Text fill="#f2f2f2" style="-fx-font-size: 14px;" text="🏆" />
                 <Text style="-fx-font-family: 'Georgia'; -fx-font-size: 13px; -fx-fill: #8890A0;" text="Nivel" />
                 <Text fx:id="labelLevel" style="-fx-font-family: 'Georgia'; -fx-font-size: 16px; -fx-font-weight: bold; -fx-fill: #C9A84C;" text="01" />
             </HBox>
@@ -142,9 +143,12 @@
                 <!-- Temporizador -->
                 <VBox alignment="CENTER" spacing="6">
                     <HBox alignment="CENTER" spacing="10">
-                        <Text style="-fx-font-size: 18px;" text="⏱" />
-                        <Text fx:id="labelTime" style="-fx-font-family: 'Georgia'; -fx-font-size: 42px; -fx-font-weight: bold; -fx-fill: #C9A84C;" text="20" />
-                        <Text style="-fx-font-family: 'Georgia'; -fx-font-size: 16px; -fx-fill: #606878;" text="seg" />
+                        <Text fill="#27d372" style="-fx-font-size: 18px;" text="⏱" />
+                        <Text fx:id="labelTime" style="-fx-font-family: 'Consolas'; -fx-font-size: 42px; -fx-font-weight: bold; -fx-fill: #C9A84C;" text="20">
+                     <font>
+                        <Font name="Consolas" size="12.0" />
+                     </font></Text>
+                        <Text fill="WHITE" style="-fx-font-family: 'Georgia'; -fx-font-size: 20px; -fx-fill: #ffffff;" text="seg" />
                     </HBox>
                     <ProgressBar fx:id="progressTime" prefHeight="10" prefWidth="380" progress="1.0" style="-fx-accent: #C9A84C; -fx-background-color: #343440; -fx-background-radius: 8; -fx-control-inner-background: #343440;" />
                 </VBox>
@@ -161,7 +165,7 @@
                 </HBox>
 
                 <!-- Instrucción -->
-                <Text style="-fx-font-family: 'Georgia'; -fx-font-size: 14px; -fx-fill: #606878;" text="Escribe la siguiente palabra:" />
+                <Text fill="WHITE" style="-fx-font-family: 'Georgia'; -fx-font-size: 14px; -fx-fill: #ffffff;" text="Escribe la siguiente palabra:" />
 
                 <!-- Post-it con la palabra -->
                 <StackPane>
@@ -177,7 +181,7 @@
 
                 <!-- Campo de texto -->
                 <VBox alignment="CENTER" spacing="8">
-                    <TextField fx:id="fieldAnswer" prefHeight="46" prefWidth="380" promptText="Escribe aquí..." style="-fx-font-family: 'Georgia'; -fx-font-size: 17px; -fx-background-color: #1E1E28; -fx-background-radius: 12; -fx-border-color: #44402A; -fx-border-radius: 12; -fx-border-width: 2; -fx-text-fill: #E8EAF0; -fx-padding: 8 16 8 16;" />
+                    <TextField fx:id="fieldAnswer" alignment="CENTER" prefHeight="46" prefWidth="380" promptText="Escribe aquí..." style="-fx-font-family: 'Georgia'; -fx-font-size: 17px; -fx-background-color: #1E1E28; -fx-background-radius: 12; -fx-border-color: #44402A; -fx-border-radius: 12; -fx-border-width: 2; -fx-text-fill: #E8EAF0; -fx-padding: 8 16 8 16;" />
                     <HBox alignment="CENTER" spacing="6">
                         <Text fx:id="iconFeedback" style="-fx-font-size: 15px;" text="✅" visible="false" />
                         <Text fx:id="labelFeedback" style="-fx-font-family: 'Georgia'; -fx-font-size: 14px; -fx-fill: #70C870; -fx-font-weight: bold;" text="" />

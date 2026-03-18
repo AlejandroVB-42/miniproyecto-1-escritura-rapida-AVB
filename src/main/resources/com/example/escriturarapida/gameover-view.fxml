@@ -119,7 +119,7 @@
                         <Text style="-fx-font-size: 20px;" text="⏱" />
                         <VBox spacing="2">
                             <Text style="-fx-font-family: 'Georgia'; -fx-font-size: 12px; -fx-fill: #606878;" text="Tiempo al finalizar" />
-                            <Text fx:id="timeRemainingLabel" style="-fx-font-family: 'Georgia'; -fx-font-size: 15px; -fx-fill: #8890A0;" text="" />
+                            <Text fx:id="timeRemainingLabel" style="-fx-font-family: 'Georgia'; -fx-font-size: 15px; -fx-fill: #ffffff;" text="" />
                         </VBox>
                     </HBox>
                 </VBox>
