@@ -21,6 +21,9 @@ import javafx.stage.Stage;
  */
 public class HelpController {
 
+    /** Creates a new {@code HelpController} instance (called by the FXMLLoader). */
+    public HelpController() {}
+
     @FXML private Button backButton;
 
     /**

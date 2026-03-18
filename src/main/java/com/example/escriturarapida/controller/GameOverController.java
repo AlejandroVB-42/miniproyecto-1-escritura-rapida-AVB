@@ -24,6 +24,9 @@ import javafx.stage.Stage;
  */
 public class GameOverController {
 
+    /** Creates a new {@code GameOverController} instance (called by the FXMLLoader). */
+    public GameOverController() {}
+
     @FXML private Text levelsCompletedLabel;
     @FXML private Text timeRemainingLabel;
     @FXML private Button restartButton;

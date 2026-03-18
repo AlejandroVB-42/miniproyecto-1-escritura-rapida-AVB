@@ -27,6 +27,9 @@ import javafx.stage.Stage;
  */
 public class MenuController {
 
+    /** Creates a new {@code MenuController} instance (called by the FXMLLoader). */
+    public MenuController() {}
+
     @FXML
     private Button playButton;
 
