@@ -18,6 +18,9 @@ import java.io.IOException;
  */
 public class Main extends Application {
 
+    /** Creates a new {@code Main} instance (called by the JavaFX runtime). */
+    public Main() {}
+
     /**
      * Called by the JavaFX runtime to initialize the primary stage.
      * Loads and displays the main menu screen.
